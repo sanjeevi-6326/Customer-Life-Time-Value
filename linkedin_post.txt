@@ -1,0 +1,13 @@
+💰 Customer Lifetime Value
+
+I estimated CLV from sample order data using Python.
+
+🔹 Estimated 2-year CLV: about ₹97,700 per customer (assuming a 20% margin)
+🔹 Highest by city: Chennai
+🔹 Marketing use: set an acquisition budget limit and focus retention offers
+
+My takeaway: CLV depends heavily on assumptions, so show them clearly.
+
+GitHub: [your repo link]
+
+#CLV #MarketingAnalytics #Python #DataAnalytics #BTech #AIandDS #LearningInPublic
